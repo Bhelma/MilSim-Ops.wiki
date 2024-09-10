@@ -3,8 +3,5 @@ De esta manera las recuperamos y no las vinculamos a la mision original.
 Conseguimos tambien un lugar donde incluir cualquier modificacion que necesite para la mision, asi como cualquier script.
 
 Los mods que dependen son:
-* Vudu Scope
-* NGSW
-* Laser Rangerfinder
-* Supressors
+
 * ZU-23
